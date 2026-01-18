@@ -2,8 +2,6 @@
 **AI-Powered Second Brain — Built with OpenAI SDK**
 
 
-🌐 **[View Live Application](https://openai-file-brain-web.vercel.app/)**
-
 > **Transform your documents into an intelligent, searchable knowledge base. Ask questions in natural language, get answers with context, and explore your knowledge like never before.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -243,8 +241,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-
-[Live Demo](https://openai-file-brain-web.vercel.app/) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
